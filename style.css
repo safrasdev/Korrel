@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #1c1c1c;
+    overflow-y: hidden;
+}
+.playground{
+    width: 100%;
+    height: 100vh;
+}
+.code_editor{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    resize: none;
+    color: aliceblue;
+    font-size: 22px;
+    outline: none;
+    border: none;
+    padding: 20px;
+    font-family: monospace;
+}
+.watermark{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    color: aliceblue;
+    font-size: 22px;
+    z-index: 99; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 20px;
+}
