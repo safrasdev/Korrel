@@ -1,4 +1,4 @@
-alert("Welcome to Korrel language. it's very basic coding language created by Safras. Your codes output will be displayed on your browser console. You can also type /help for coding guide. Thank you")
+alert("Welcome to Korrel language. it's a very basic console based coding language created by Safras. Your codes output will be displayed on your browser console. You can type /help for coding guide. Thank you")
 
 const memory = {};
 let codeEditor = document.querySelector(".code_editor");
